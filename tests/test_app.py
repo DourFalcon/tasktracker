@@ -1,6 +1,7 @@
-import pytest 
+import pytest
 
 from app import main
+
 
 @pytest.fixture
 def client():

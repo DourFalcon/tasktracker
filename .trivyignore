@@ -1,0 +1,5 @@
+# False positive: setuptools 70.3.0 is not installed in the image (pip list
+# shows no copy). Trivy reads it from the SBOM that ships inside the
+# psycopg2-binary wheel, which lists the wheel's build tools.
+# Revisit when psycopg2-binary or the base image updates.
+CVE-2025-47273
